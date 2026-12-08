@@ -1,0 +1,33 @@
+{
+  "name": "today-todo-desktop",
+  "version": "1.0.0",
+  "description": "今日待办 - 桌面便携版",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "dist": "electron-builder --win portable --x64"
+  },
+  "build": {
+    "appId": "com.workbuddy.todaytodo",
+    "productName": "今日待办",
+    "files": [
+      "index.html",
+      "main.js"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "今日待办-便携版.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "38.8.6",
+    "electron-builder": "26.18.0"
+  }
+}

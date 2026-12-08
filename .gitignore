@@ -1,0 +1,9 @@
+node_modules/
+dist/
+TodoData/
+*.exe
+*.log
+*.nsis.7z.tmp
+.workbuddy/
+.wbapp_*.genie
+_desktop/
